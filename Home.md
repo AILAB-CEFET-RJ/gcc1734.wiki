@@ -2,8 +2,8 @@ Welcome to the gcc1734 wiki!
 
 ```mermaid
 mindmap
-  root((Agentes simples))
-    Tipos
+  root((Busca simples))
+    Agentes
       Racionais
       Planejadores
         Simulam ações para construir um plano
@@ -22,12 +22,14 @@ mindmap
       cada nó é um plano
       simulam futuros possíveis
     Algoritmos de Busca
-      BFS
-      DFS
-      UFS
-      DLS
-      IDS
-      Busca gulosa
-      A*
+      Busca cega
+        BFS
+        DFS
+        UFS
+        DLS
+        IDS
+      Busca com heurística
+        Busca gulosa
+        A*
 
 ```
