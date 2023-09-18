@@ -19,8 +19,8 @@ mindmap
       cada vértice é um estado
       cada aresta é uma ação possível
     Árvore de busca
-      Pen and paper
-      Mermaid
+      cada nó é um plano
+      simulam futuros possíveis
     Algoritmos de Busca
       BFS
       DFS
